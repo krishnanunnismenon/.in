@@ -46,15 +46,24 @@
       },
     });
 
-    gsap.set(plates.slice(1), { autoAlpha: 0, xPercent: 22, z: -110, rotationY: -16, rotation: 4 });
+    const artwork = plates.map(plate => plate.querySelector(".plate-art") ?? plate);
+    gsap.set(plates.slice(1), { autoAlpha: 0 });
+    gsap.set(artwork.slice(1), { xPercent: 15, yPercent: 9, z: -150, rotationY: -14 });
     timeline.to({}, { duration: scenes.length - 1 }, 0);
     plates.slice(1).forEach((plate, position) => {
       const boundary = position + 1;
       const start = boundary - 0.58;
       const subjects = plate.querySelectorAll("[data-drift]");
+      // Keep the full-screen background in place while the artwork moves in depth.
       timeline
-        .to(plates[position], { autoAlpha: 0, xPercent: -18, z: -130, rotationY: 16, rotation: -4, duration: 0.54 }, start)
-        .to(plate, { autoAlpha: 1, xPercent: 0, z: 0, rotationY: 0, rotation: 0, duration: 0.54 }, start);
+        .to(plates[position], { autoAlpha: 0, duration: 0.54 }, start)
+        .to(plate, { autoAlpha: 1, duration: 0.54 }, start)
+        .to(artwork[position], {
+          xPercent: -12, yPercent: -9, z: -160, rotationY: 13, duration: 0.54, ease: "power1.in",
+        }, start)
+        .to(artwork[boundary], {
+          xPercent: 0, yPercent: 0, z: 0, rotationY: 0, duration: 0.54, ease: "power2.out",
+        }, start);
       if (subjects.length) {
         timeline.fromTo(subjects, { yPercent: 22 }, {
           yPercent: 0, duration: 0.42, stagger: 0.05, ease: "power2.out",

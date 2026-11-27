@@ -2,12 +2,17 @@
 
 The Vercel project for `projects.krishnanunni.in`. Kaanu is the first entry.
 Site files are in `public/`. To add a project or a scene, add a `section.scene` with
-a unique ID, one `h2`, and one `.plate` in `public/index.html`. The scene index
+a unique ID, one `h2`, and one `.plate` with a `.plate-art` body in `public/index.html`. The scene index
 and scroll timeline use that markup.
 
 The gallery uses GSAP and ScrollTrigger 3.14.2. Both scripts are served locally
 from `public/vendor/` with the license notices bundled by GreenSock. With reduced
 motion enabled, the gallery uses a regular page layout with all scenes in order.
+
+The full-screen stage stays in place while native scrolling advances the scenes.
+Use a unique ID for each scene so readers can link directly to it. Geist Sans is
+bundled with the gallery under the SIL Open Font License. The mobile layout puts
+the artwork above the scene text, and short viewports use the static layout.
 
 ## Run locally
 
