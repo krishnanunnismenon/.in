@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101310">
+  <meta name="description" content="Personal projects by Krishnanunni, starting with Kaanu for Android.">
+  <link rel="icon" href="/assets/kaanu.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/vendor/gsap.min.js" defer></script>
+  <script src="/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="/gallery.js" defer></script>
+  <script src="/release.js" defer></script>
+  <title>Projects · Krishnanunni</title>
+</head>
+<body>
+  <main>
+    <header class="identity">
+      <h1>Projects</h1>
+      <a href="https://krishnanunni.in">Krishnanunni</a>
+    </header>
+
+    <div class="gallery">
+      <div class="story">
+        <section class="scene" id="kaanu" aria-labelledby="kaanu-name">
+          <div class="scene-copy">
+            <img class="app-icon" src="/assets/kaanu.svg" width="54" height="54" alt="">
+            <h2 id="kaanu-name">Kaanu</h2>
+            <p class="description">Work calls, in sync.<br>From Android to your CRM.</p>
+            <div class="release">
+              <a class="download" href="/downloads/kaanu.apk" download hidden>Download APK</a>
+              <p class="release-status"><span data-release-status>APK release pending</span> <span aria-hidden="true">·</span> Android 10+</p>
+            </div>
+            <a class="continue" href="#call-handoff">Explore Kaanu <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+          </div>
+          <figure class="plate plate-phone">
+            <div class="orbit orbit-near" aria-hidden="true"></div>
+            <div class="orbit orbit-far" aria-hidden="true"></div>
+            <div class="device">
+              <img src="/assets/kaanu-screen.webp" width="382" height="850"
+                alt="Kaanu’s Android screen with CRM address and connection code fields" fetchpriority="high">
+            </div>
+          </figure>
+        </section>
+
+        <section class="scene" id="call-handoff" aria-labelledby="call-title">
+          <div class="scene-copy">
+            <h2 id="call-title">Call<br class="desktop-break"> handoff</h2>
+            <p class="description">Send a request from your CRM. Tap it once on your work phone to call.</p>
+            <a class="continue" href="#recording-sync">Recording sync <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+          </div>
+          <figure class="plate plate-call" role="img" aria-label="Illustration of a CRM call request arriving on a work phone">
+            <div class="call-path" aria-hidden="true">
+              <svg viewBox="0 0 480 275" preserveAspectRatio="none" fill="none"><path d="M4 74H155C232 74 194 201 273 201H476" stroke="currentColor" stroke-width="2" stroke-dasharray="5 7"/></svg>
+            </div>
+            <div class="call-ticket source-ticket" data-drift aria-hidden="true">
+              <span class="ticket-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20h6m-3-3.5V20"/></svg></span>
+              <div><small>CRM</small><strong>Call on phone</strong></div>
+            </div>
+            <div class="call-ticket phone-ticket" data-drift aria-hidden="true">
+              <img src="/assets/kaanu.svg" alt="" width="48" height="48">
+              <div><small>Kaanu</small><strong>Call request</strong></div>
+              <span class="ticket-icon ring-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 4H5a1 1 0 0 0-1 1c0 8.3 6.7 15 15 15a1 1 0 0 0 1-1v-2.5l-4-1.5-1.4 1.4a12.5 12.5 0 0 1-7-7L9 8z"/></svg></span>
+            </div>
+          </figure>
+        </section>
+
+        <section class="scene" id="recording-sync" aria-labelledby="sync-title">
+          <div class="scene-copy">
+            <h2 id="sync-title">Recording<br class="desktop-break"> sync</h2>
+            <p class="description">Kaanu matches recordings saved by your dialer to work calls and sends them to your CRM.</p>
+            <details>
+              <summary>How to set up</summary>
+              <p>Pair Kaanu with your CRM’s HTTPS address and connection code. Choose your work SIM and share your dialer’s recording folder.</p>
+            </details>
+          </div>
+          <figure class="plate plate-audio" role="img" aria-label="Illustration of an audio recording synced to a CRM">
+            <div class="audio-card" data-drift aria-hidden="true">
+              <svg class="wave" viewBox="0 0 400 128" fill="none" preserveAspectRatio="none">
+                <path class="wave-base" d="M0 64H400"/>
+                <path class="wave-sound" d="M8 61v6m12-11v16m12-22v28m12-19v10m12-36v62m12-52v42m12-64v86m12-63v40m12-47v54m12-35v16m12-30v44m12-67v90m12-72v54m12-85v116m12-94v72m12-62v52m12-37v22m12-43v64m12-48v32m12-24v16m12-35v54m12-45v36m12-67v98m12-80v62m12-73v84m12-67v50m12-43v36m12-25v14m12-40v66m12-51v36m12-25v14m12-18v22m12-14v6"/>
+              </svg>
+              <div class="audio-meta"><strong>Call recording</strong><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="m5 12 4 4L19 6"/></svg>Synced</span></div>
+            </div>
+          </figure>
+        </section>
+      </div>
+
+      <div class="screen" hidden>
+        <div class="frames"></div>
+        <nav class="reel-nav" aria-label="Gallery scenes"></nav>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

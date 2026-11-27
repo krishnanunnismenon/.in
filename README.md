@@ -2,6 +2,12 @@
 
 A narrow personal homepage, two authored essays, and an interactive ThinkPad lesson at `/lab/thinkpad`. Next.js statically exports the site; the simulation runs entirely in the browser. No API key, backend, account, audio stream, or connection to the real homelab is required.
 
+## Projects gallery
+
+The source for [projects.krishnanunni.in](https://projects.krishnanunni.in/) lives in
+[`projects-site/`](projects-site/README.md). It has a separate Vercel project and its
+own static output directory. The main portfolio still builds from the repository root.
+
 ## Install and run
 
 Use npm and the committed `package-lock.json`. Verified with Node **26.3.0** and npm **11.16.0** on macOS arm64. Native TypeScript tests require a Node version with TypeScript stripping; use the verified version when reproducing the handover.
